@@ -7,5 +7,11 @@ WORKDIR /app
 #copy the files
 COPY . .
 
+#copy the package.json file
+COPY package.json .
+
+#install the dependencies
+RUN npm install
+
 #run the app
-CMD ["node", "index.js"]
+CMD ["npm", "start"]
