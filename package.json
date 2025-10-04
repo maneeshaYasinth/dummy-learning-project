@@ -1,0 +1,24 @@
+{
+  "name": "dummy-learning-project",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start":"nodemon -L index.js"
+      },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maneeshaYasinth/dummy-learning-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/maneeshaYasinth/dummy-learning-project/issues"
+  },
+  "homepage": "https://github.com/maneeshaYasinth/dummy-learning-project#readme",
+  "description": "",
+  "dependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
